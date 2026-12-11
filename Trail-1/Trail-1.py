@@ -5,16 +5,16 @@ import torch.nn as nn
 import torch.nn.functional as F
 from torch.utils.data import Dataset, DataLoader
 import torchaudio
-from torchsummary import summary
+from pathlib import Path
 from tqdm import tqdm
 import matplotlib.pyplot as plt
 from sklearn.metrics import classification_report, ConfusionMatrixDisplay, confusion_matrix
 
-ANNOTATIONS_FILE = r"/kaggle/input/datasets/chrisfilo/urbansound8k/UrbanSound8K.csv"
-AUDIO_DIR = r"/kaggle/input/datasets/chrisfilo/urbansound8k"
+ANNOTATIONS_FILE = r"UrbanSound8K.csv"
+AUDIO_DIR = r"urbansound8k"
 TARGET_SR = 16000
 NUM_SAMPLES = TARGET_SR * 4
-
+checkpoint_path = Path(r"Trail-1")
 
 class UrbanSound(Dataset):
     def __init__(self, annotations_file, audio_dir, folds, target_sr, num_samples, transformations=None):
@@ -101,7 +101,6 @@ class CNN(nn.Module):
             nn.ReLU(),
             nn.MaxPool2d(kernel_size=2),
 
-            # Classifier head (works for any clip length, outputs raw logits)
             nn.AdaptiveAvgPool2d((1, 1)),
             nn.Flatten(),
             nn.Linear(128, num_classes),
@@ -128,11 +127,6 @@ test_dataset  = UrbanSound(ANNOTATIONS_FILE, AUDIO_DIR, [10], TARGET_SR, NUM_SAM
 train_dataloader = DataLoader(train_dataset, batch_size=32, shuffle=True, num_workers=2)
 val_dataloader   = DataLoader(val_dataset, batch_size=32, shuffle=False, num_workers=2)
 test_dataloader  = DataLoader(test_dataset, batch_size=32, shuffle=False, num_workers=2)
-
-# Verify model + one real batch end-to-end
-# device = "cuda" if torch.cuda.is_available() else "cpu"
-# cnn = CNN(num_classes=10).to(device)
-# summary(cnn, (1, 64, 126), device=device)
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
 model = CNN().to(device)
@@ -171,7 +165,7 @@ for i in range(epochs):
     avg_val_loss = val_loss/len(val_dataloader)
     if avg_val_loss<best_val_loss:
         best_val_loss = avg_val_loss
-        torch.save(model.state_dict(),"model-1.pt")
+        torch.save(model.state_dict(),checkpoint_path/"model-1.pt")
 
 meta_df = pd.read_csv(ANNOTATIONS_FILE)
 id_to_class = meta_df[["classID", "class"]].drop_duplicates().set_index("classID")["class"].to_dict()
