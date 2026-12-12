@@ -1,0 +1,422 @@
+[
+  {
+    "sound": "dog_bark",
+    "class_id": 3,
+    "start_sec": 0.0,
+    "end_sec": 4.0,
+    "source_file": "69661-3-0-14.wav"
+  },
+  {
+    "sound": "car_horn",
+    "class_id": 1,
+    "start_sec": 4.0,
+    "end_sec": 8.0,
+    "source_file": "28808-1-1-0.wav"
+  },
+  {
+    "sound": "jackhammer",
+    "class_id": 7,
+    "start_sec": 8.0,
+    "end_sec": 12.0,
+    "source_file": "162134-7-10-3.wav"
+  },
+  {
+    "sound": "jackhammer",
+    "class_id": 7,
+    "start_sec": 12.0,
+    "end_sec": 16.0,
+    "source_file": "162134-7-13-3.wav"
+  },
+  {
+    "sound": "dog_bark",
+    "class_id": 3,
+    "start_sec": 16.0,
+    "end_sec": 16.718,
+    "source_file": "26255-3-6-0.wav"
+  },
+  {
+    "sound": "jackhammer",
+    "class_id": 7,
+    "start_sec": 16.718,
+    "end_sec": 20.718,
+    "source_file": "162134-7-13-2.wav"
+  },
+  {
+    "sound": "drilling",
+    "class_id": 4,
+    "start_sec": 20.718,
+    "end_sec": 24.718,
+    "source_file": "180127-4-0-18.wav"
+  },
+  {
+    "sound": "dog_bark",
+    "class_id": 3,
+    "start_sec": 24.718,
+    "end_sec": 28.718,
+    "source_file": "51024-3-0-2.wav"
+  },
+  {
+    "sound": "engine_idling",
+    "class_id": 5,
+    "start_sec": 28.718,
+    "end_sec": 32.718,
+    "source_file": "15544-5-0-13.wav"
+  },
+  {
+    "sound": "air_conditioner",
+    "class_id": 0,
+    "start_sec": 32.718,
+    "end_sec": 36.718,
+    "source_file": "189982-0-0-27.wav"
+  },
+  {
+    "sound": "siren",
+    "class_id": 8,
+    "start_sec": 36.718,
+    "end_sec": 40.718,
+    "source_file": "74364-8-1-24.wav"
+  },
+  {
+    "sound": "siren",
+    "class_id": 8,
+    "start_sec": 40.718,
+    "end_sec": 44.718,
+    "source_file": "93567-8-0-17.wav"
+  },
+  {
+    "sound": "dog_bark",
+    "class_id": 3,
+    "start_sec": 44.718,
+    "end_sec": 48.718,
+    "source_file": "71312-3-0-1.wav"
+  },
+  {
+    "sound": "children_playing",
+    "class_id": 2,
+    "start_sec": 48.718,
+    "end_sec": 52.718,
+    "source_file": "14470-2-0-10.wav"
+  },
+  {
+    "sound": "engine_idling",
+    "class_id": 5,
+    "start_sec": 52.718,
+    "end_sec": 56.718,
+    "source_file": "106014-5-0-1.wav"
+  },
+  {
+    "sound": "drilling",
+    "class_id": 4,
+    "start_sec": 56.718,
+    "end_sec": 60.718,
+    "source_file": "187863-4-0-5.wav"
+  },
+  {
+    "sound": "children_playing",
+    "class_id": 2,
+    "start_sec": 60.718,
+    "end_sec": 64.718,
+    "source_file": "155280-2-0-7.wav"
+  },
+  {
+    "sound": "car_horn",
+    "class_id": 1,
+    "start_sec": 64.718,
+    "end_sec": 66.458,
+    "source_file": "175850-1-0-0.wav"
+  },
+  {
+    "sound": "air_conditioner",
+    "class_id": 0,
+    "start_sec": 66.458,
+    "end_sec": 70.458,
+    "source_file": "189985-0-0-4.wav"
+  },
+  {
+    "sound": "gun_shot",
+    "class_id": 6,
+    "start_sec": 70.458,
+    "end_sec": 71.627,
+    "source_file": "157207-6-2-0.wav"
+  },
+  {
+    "sound": "gun_shot",
+    "class_id": 6,
+    "start_sec": 71.627,
+    "end_sec": 74.555,
+    "source_file": "157207-6-0-0.wav"
+  },
+  {
+    "sound": "children_playing",
+    "class_id": 2,
+    "start_sec": 74.555,
+    "end_sec": 78.555,
+    "source_file": "129750-2-0-34.wav"
+  },
+  {
+    "sound": "drilling",
+    "class_id": 4,
+    "start_sec": 78.555,
+    "end_sec": 82.555,
+    "source_file": "187863-4-0-2.wav"
+  },
+  {
+    "sound": "siren",
+    "class_id": 8,
+    "start_sec": 82.555,
+    "end_sec": 86.555,
+    "source_file": "88121-8-0-3.wav"
+  },
+  {
+    "sound": "air_conditioner",
+    "class_id": 0,
+    "start_sec": 86.555,
+    "end_sec": 90.555,
+    "source_file": "189982-0-0-11.wav"
+  },
+  {
+    "sound": "car_horn",
+    "class_id": 1,
+    "start_sec": 90.555,
+    "end_sec": 94.555,
+    "source_file": "28808-1-0-3.wav"
+  },
+  {
+    "sound": "siren",
+    "class_id": 8,
+    "start_sec": 94.555,
+    "end_sec": 98.555,
+    "source_file": "74364-8-1-5.wav"
+  },
+  {
+    "sound": "car_horn",
+    "class_id": 1,
+    "start_sec": 98.555,
+    "end_sec": 100.415,
+    "source_file": "100648-1-4-0.wav"
+  },
+  {
+    "sound": "jackhammer",
+    "class_id": 7,
+    "start_sec": 100.415,
+    "end_sec": 104.415,
+    "source_file": "162134-7-17-4.wav"
+  },
+  {
+    "sound": "drilling",
+    "class_id": 4,
+    "start_sec": 104.415,
+    "end_sec": 108.415,
+    "source_file": "118278-4-0-13.wav"
+  },
+  {
+    "sound": "dog_bark",
+    "class_id": 3,
+    "start_sec": 108.415,
+    "end_sec": 112.415,
+    "source_file": "30344-3-0-1.wav"
+  },
+  {
+    "sound": "street_music",
+    "class_id": 9,
+    "start_sec": 112.415,
+    "end_sec": 116.415,
+    "source_file": "164377-9-0-16.wav"
+  },
+  {
+    "sound": "children_playing",
+    "class_id": 2,
+    "start_sec": 116.415,
+    "end_sec": 120.415,
+    "source_file": "164194-2-0-10.wav"
+  },
+  {
+    "sound": "jackhammer",
+    "class_id": 7,
+    "start_sec": 120.415,
+    "end_sec": 124.415,
+    "source_file": "188813-7-10-0.wav"
+  },
+  {
+    "sound": "engine_idling",
+    "class_id": 5,
+    "start_sec": 124.415,
+    "end_sec": 128.415,
+    "source_file": "102857-5-0-27.wav"
+  },
+  {
+    "sound": "siren",
+    "class_id": 8,
+    "start_sec": 128.415,
+    "end_sec": 132.415,
+    "source_file": "165166-8-0-5.wav"
+  },
+  {
+    "sound": "car_horn",
+    "class_id": 1,
+    "start_sec": 132.415,
+    "end_sec": 134.035,
+    "source_file": "100648-1-3-0.wav"
+  },
+  {
+    "sound": "drilling",
+    "class_id": 4,
+    "start_sec": 134.035,
+    "end_sec": 138.035,
+    "source_file": "99192-4-0-7.wav"
+  },
+  {
+    "sound": "engine_idling",
+    "class_id": 5,
+    "start_sec": 138.035,
+    "end_sec": 142.035,
+    "source_file": "118558-5-0-2.wav"
+  },
+  {
+    "sound": "air_conditioner",
+    "class_id": 0,
+    "start_sec": 142.035,
+    "end_sec": 146.035,
+    "source_file": "189982-0-0-42.wav"
+  },
+  {
+    "sound": "street_music",
+    "class_id": 9,
+    "start_sec": 146.035,
+    "end_sec": 150.035,
+    "source_file": "172519-9-0-67.wav"
+  },
+  {
+    "sound": "engine_idling",
+    "class_id": 5,
+    "start_sec": 150.035,
+    "end_sec": 153.085,
+    "source_file": "141240-5-0-0.wav"
+  },
+  {
+    "sound": "children_playing",
+    "class_id": 2,
+    "start_sec": 153.085,
+    "end_sec": 157.085,
+    "source_file": "155262-2-0-2.wav"
+  },
+  {
+    "sound": "jackhammer",
+    "class_id": 7,
+    "start_sec": 157.085,
+    "end_sec": 161.085,
+    "source_file": "178261-7-3-3.wav"
+  },
+  {
+    "sound": "gun_shot",
+    "class_id": 6,
+    "start_sec": 161.085,
+    "end_sec": 162.582,
+    "source_file": "205013-6-0-0.wav"
+  },
+  {
+    "sound": "engine_idling",
+    "class_id": 5,
+    "start_sec": 162.582,
+    "end_sec": 166.582,
+    "source_file": "102857-5-0-15.wav"
+  },
+  {
+    "sound": "street_music",
+    "class_id": 9,
+    "start_sec": 166.582,
+    "end_sec": 170.582,
+    "source_file": "115241-9-0-6.wav"
+  },
+  {
+    "sound": "siren",
+    "class_id": 8,
+    "start_sec": 170.582,
+    "end_sec": 174.582,
+    "source_file": "93567-8-0-3.wav"
+  },
+  {
+    "sound": "dog_bark",
+    "class_id": 3,
+    "start_sec": 174.582,
+    "end_sec": 178.582,
+    "source_file": "196127-3-0-1.wav"
+  },
+  {
+    "sound": "street_music",
+    "class_id": 9,
+    "start_sec": 178.582,
+    "end_sec": 182.582,
+    "source_file": "136558-9-1-10.wav"
+  },
+  {
+    "sound": "gun_shot",
+    "class_id": 6,
+    "start_sec": 182.582,
+    "end_sec": 183.908,
+    "source_file": "25037-6-1-0.wav"
+  },
+  {
+    "sound": "gun_shot",
+    "class_id": 6,
+    "start_sec": 183.908,
+    "end_sec": 184.768,
+    "source_file": "200460-6-2-0.wav"
+  },
+  {
+    "sound": "street_music",
+    "class_id": 9,
+    "start_sec": 184.768,
+    "end_sec": 188.768,
+    "source_file": "138017-9-1-6.wav"
+  },
+  {
+    "sound": "air_conditioner",
+    "class_id": 0,
+    "start_sec": 188.768,
+    "end_sec": 192.768,
+    "source_file": "167464-0-0-1.wav"
+  },
+  {
+    "sound": "children_playing",
+    "class_id": 2,
+    "start_sec": 192.768,
+    "end_sec": 196.768,
+    "source_file": "129750-2-0-48.wav"
+  },
+  {
+    "sound": "car_horn",
+    "class_id": 1,
+    "start_sec": 196.768,
+    "end_sec": 200.768,
+    "source_file": "28808-1-0-11.wav"
+  },
+  {
+    "sound": "gun_shot",
+    "class_id": 6,
+    "start_sec": 200.768,
+    "end_sec": 203.118,
+    "source_file": "174289-6-1-0.wav"
+  },
+  {
+    "sound": "air_conditioner",
+    "class_id": 0,
+    "start_sec": 203.118,
+    "end_sec": 207.118,
+    "source_file": "189982-0-0-13.wav"
+  },
+  {
+    "sound": "drilling",
+    "class_id": 4,
+    "start_sec": 207.118,
+    "end_sec": 211.118,
+    "source_file": "99192-4-0-55.wav"
+  },
+  {
+    "sound": "street_music",
+    "class_id": 9,
+    "start_sec": 211.118,
+    "end_sec": 215.118,
+    "source_file": "155241-9-0-79.wav"
+  }
+]
