@@ -1,0 +1,19 @@
+Fold 10 Results -> Macro F1 (@0.5): 0.756 | mAP: 0.856
+
+                  precision    recall  f1-score   support
+
+ air_conditioner      0.508     0.990     0.671       100
+        car_horn      0.875     0.848     0.862        33
+children_playing      0.672     0.800     0.731       100
+        dog_bark      0.931     0.670     0.779       100
+        drilling      0.593     0.830     0.692       100
+   engine_idling      0.950     0.409     0.571        93
+        gun_shot      0.842     1.000     0.914        32
+      jackhammer      0.787     0.771     0.779        96
+           siren      0.772     0.735     0.753        83
+    street_music      0.790     0.830     0.810       100
+
+       micro avg      0.706     0.771     0.737       837
+       macro avg      0.772     0.788     0.756       837
+    weighted avg      0.757     0.771     0.736       837
+     samples avg      0.689     0.771     0.716       837
